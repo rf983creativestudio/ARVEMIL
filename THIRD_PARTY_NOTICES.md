@@ -2,7 +2,7 @@
 
 ## Orthodox Calendar project — calendar-index data
 
-LUMENORA includes a transformed index of names and liturgical commemorations from selected tradition calendar files in the [Orthodox Calendar project](https://github.com/nikolareljin/orthodox-calendar).
+ARVEMIL includes a transformed index of names and liturgical commemorations from selected tradition calendar files in the [Orthodox Calendar project](https://github.com/nikolareljin/orthodox-calendar).
 
 - Upstream project: https://github.com/nikolareljin/orthodox-calendar
 - Upstream data folder: https://github.com/nikolareljin/orthodox-calendar/tree/main/backend/app/data/traditions
@@ -12,7 +12,7 @@ LUMENORA includes a transformed index of names and liturgical commemorations fro
 - Upstream copyright notice: Copyright (c) 2024 Orthodox Calendar Contributors
 - Imported source files: Assyrian, Armenian, Bulgarian, Coptic, Ethiopian, Georgian, Greek, Malankara, Oriental, Romanian, Russian, Serbian and Syriac tradition calendars, plus the OCA Julian base calendar and the Neobyzantine hagiography index.
 
-The imported index is a transformed compilation of names, calendar dates, tradition labels, entry types, source-attributed recognition metadata and available outbound reference links. The Greek calendar dataset contributes 1,420 additional names; the OCA Julian base calendar contributes 2,095 additional names; the Neobyzantine hagiography index contributes 104 additional names. The imports filter clear feast/event entries and deduplicate exact normalized names against the existing index. Only names, calendar dates, tradition labels, entry types, source-attributed recognition metadata where available and outbound reference URLs are retained; upstream biography notes are not copied. LUMENORA does not reproduce the upstream biography notes. Calendar entries may include collective commemorations and are not all individual persons. Liturgical commemorations are not birth/death dates. The dataset is not a universal Christian canon of saints.
+The imported index is a transformed compilation of names, calendar dates, tradition labels, entry types, source-attributed recognition metadata and available outbound reference links. The Greek calendar dataset contributes 1,420 additional names; the OCA Julian base calendar contributes 2,095 additional names; the Neobyzantine hagiography index contributes 104 additional names. The imports filter clear feast/event entries and deduplicate exact normalized names against the existing index. Only names, calendar dates, tradition labels, entry types, source-attributed recognition metadata where available and outbound reference URLs are retained; upstream biography notes are not copied. ARVEMIL does not reproduce the upstream biography notes. Calendar entries may include collective commemorations and are not all individual persons. Liturgical commemorations are not birth/death dates. The dataset is not a universal Christian canon of saints.
 
 ### MIT License notice
 
@@ -61,7 +61,7 @@ Twelve individual profiles cover all people canonised by Pope Francis in 2022: t
 
 ## Limits of imported calendar index data
 
-The transformed calendar compilation contains 4,716 entries. These are not 4,716 verified individual biographies or necessarily 4,716 unique historical persons. The source data includes collective commemorations, feast-day records, tradition-specific recognition labels and varying levels of external references. LUMENORA preserves source attribution and liturgical dates, and labels index-only records as such. No biographical details, miracles, life dates or universal recognition status should be inferred solely from a calendar entry.
+The transformed calendar compilation contains 4,716 entries. These are not 4,716 verified individual biographies or necessarily 4,716 unique historical persons. The source data includes collective commemorations, feast-day records, tradition-specific recognition labels and varying levels of external references. ARVEMIL preserves source attribution and liturgical dates, and labels index-only records as such. No biographical details, miracles, life dates or universal recognition status should be inferred solely from a calendar entry.
 
 
 ## Additional research sources and scope
