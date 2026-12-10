@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Search ARVEMIL's Christian knowledge library: Scripture, church history, saints, traditions, sacred art and research.">
+<meta name="theme-color" content="#17263f">
+<title>Search the Library — ARVEMIL</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.search-wrap{max-width:980px;margin:0 auto;padding:3rem 1.25rem 5rem}.search-hero{text-align:center;padding:2rem 0 1.5rem}.search-hero h1{font-family:Georgia,serif;font-size:clamp(2.2rem,6vw,4rem);margin:.4rem 0;color:var(--navy,#17263f)}.search-hero p{max-width:650px;margin:0 auto;color:var(--muted,#687080);line-height:1.7}.search-form{display:flex;gap:.65rem;max-width:720px;margin:2rem auto 1rem}.search-form input{flex:1;min-width:0;padding:1rem 1.1rem;border:1px solid #c9c2b3;border-radius:8px;font:inherit;background:#fffdf8}.search-form button{padding:.9rem 1.3rem;border:0;border-radius:8px;background:#17263f;color:white;font:inherit;cursor:pointer}.search-meta{text-align:center;color:#687080;font-size:.9rem;min-height:1.5rem}.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1.5rem}.result-card{display:block;padding:1.2rem;border:1px solid #e1dacb;border-radius:10px;background:#fffdf8;color:inherit;text-decoration:none;transition:transform .18s,border-color .18s}.result-card:hover{transform:translateY(-2px);border-color:#b89a60}.result-card small{color:#8a7044;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem}.result-card h2{font:600 1.2rem Georgia,serif;margin:.45rem 0}.result-card p{color:#626875;line-height:1.55;margin:0;font-size:.94rem}.empty{padding:2rem;text-align:center;color:#687080;border:1px dashed #c9c2b3;border-radius:10px}.quick-links{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap;margin-top:1rem}.quick-links button{border:1px solid #d8cfbd;background:transparent;border-radius:99px;padding:.45rem .8rem;cursor:pointer;color:#39465a}@media(max-width:560px){.search-form{flex-direction:column}.search-form button{width:100%}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="ARVEMIL home"><img class="brand-mark" src="assets/logo-mark.svg" alt=""><span class="brand-name">ARVEMIL</span></a><button class="menu-toggle" aria-expanded="false" aria-label="Open menu">☰</button><nav class="main-nav"><a href="index.html">Home</a><a href="scriptures.html">Scriptures</a><a href="history.html">History</a><a href="saints.html">Saints</a><a href="research-library.html">Research</a><a href="resources.html">Resources</a><a class="nav-about" href="about.html">About</a></nav></div></header>
+<main class="search-wrap">
+<section class="search-hero"><p class="eyebrow">THE ARVEMIL KNOWLEDGE LIBRARY</p><h1>Find your way through<br>Christian knowledge.</h1><p>Search the platform's main collections, study tools and research areas. Results link to relevant sections of ARVEMIL.</p></section>
+<form class="search-form" id="site-search" role="search"><input id="query" type="search" placeholder="Try “Gospels”, “early Church”, “saints of India”…" aria-label="Search ARVEMIL" autocomplete="off"><button type="submit">Search</button></form>
+<div class="quick-links" aria-label="Popular searches"><button type="button" data-query="Bible">Bible</button><button type="button" data-query="saints">Saints</button><button type="button" data-query="history">Church history</button><button type="button" data-query="research">Research</button><button type="button" data-query="India">India</button></div>
+<p class="search-meta" id="search-meta" aria-live="polite">Explore the collections below or enter a search term.</p>
+<section class="results" id="results" aria-label="Search results">
+<a class="result-card" href="scriptures.html"><small>Scripture</small><h2>Bible and Scriptures</h2><p>Explore biblical books, translations, manuscripts and textual history.</p></a>
+<a class="result-card" href="history.html"><small>History</small><h2>Church History</h2><p>Trace Christianity across centuries, regions and historical movements.</p></a>
+<a class="result-card" href="saints.html"><small>People</small><h2>Saints and Holy People</h2><p>Discover Christian lives, witness, traditions and biographical research.</p></a>
+<a class="result-card" href="research-library.html"><small>Research</small><h2>Research Library</h2><p>Browse historical sources, scholarly topics and research collections.</p></a>
+</section>
+</main>
+<footer class="site-footer"><div class="container"><p>ARVEMIL · Faith, Knowledge, History</p><p><a href="editorial-policy.html">Editorial policy</a> · <a href="contact.html">Contact</a></p></div></footer>
+<script src="assets/app.js"></script>
+<script>
+const entries=[
+["Bible and Scriptures","scriptures.html","Scripture","Bible books, Old Testament, New Testament, biblical canon, manuscripts and textual history."],
+["Bible Reader","bible-reader.html","Study tool","Read and explore biblical passages with a focused reading interface."],
+["Multilingual Bible Library","multilingual-bible.html","Scripture","Bible translations and languages from around the world."],
+["Translation Comparison","translation-compare.html","Study tool","Compare Bible translations and observe wording differences."],
+["Bible Study Centre","study-centre.html","Study tool","Guided passage study, context, interpretation and questions."],
+["Church History","history.html","History","Early Christianity, councils, historical periods, movements and the development of the Church."],
+["Christian Traditions","traditions.html","Traditions","Catholic, Orthodox, Protestant and other Christian traditions, beliefs and practices."],
+["Saints and Holy People","saints.html","People","Biographies, commemorations, witnesses and historical research on Christian saints."],
+["Saints of India","saints-india.html","People · India","Indian Christian history, saints, witnesses and regional traditions."],
+["The Apostles","apostles.html","People","The Twelve, apostolic ministry, early witnesses and New Testament context."],
+["Sacred Scenes","sacred-scenes.html","Art and Scripture","Illustrated scenes connected with biblical passages and Christian interpretation."],
+["Knowledge Atlas","atlas.html","Places","Places, regions and geography connected with the Bible and Christian history."],
+["Christian Places","places.html","Places","Important places in biblical narratives and Christian history."],
+["Christian Festivals","festivals.html","Calendar","Feasts, commemorations, seasons and Christian calendars."],
+["Christian Glossary","glossary.html","Reference","Definitions of theological, biblical, historical and liturgical terms."],
+["Research Library","research-library.html","Research","Research topics, source collections and historical reference material."],
+["Research Foundation","research-foundation.html","Research","The platform's research scope, method and foundations."],
+["Research Standards","research-standards.html","Research","Evidence, source evaluation, citations and responsible historical claims."],
+["Research Resources","resources.html","Resources","Useful reference tools, reading material and external resources."],
+["Christian Knowledge","knowledge.html","Learning","Core areas of Christian knowledge and different perspectives."],
+["People in Christian History","people.html","People","People and figures who shaped Christian thought, history and communities."]
+];
+const form=document.getElementById('site-search'),input=document.getElementById('query'),results=document.getElementById('results'),meta=document.getElementById('search-meta');
+function runSearch(term){const q=term.trim().toLowerCase();const found=q?entries.map(e=>({e,hay:(e[0]+" "+e[2]+" "+e[3]).toLowerCase(),score:0})).map(x=>{x.score=q.split(/\s+/).reduce((n,w)=>n+(x.hay.includes(w)?(x.e[0].toLowerCase().includes(w)?3:1):0),0);return x;}).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).map(x=>x.e):entries.slice(0,6);results.replaceChildren();found.forEach(e=>{const a=document.createElement('a');a.className='result-card';a.href=e[1];const small=document.createElement('small');small.textContent=e[2];const h=document.createElement('h2');h.textContent=e[0];const p=document.createElement('p');p.textContent=e[3];a.append(small,h,p);results.append(a);});meta.textContent=q?(found.length?found.length+' collection'+(found.length===1?'':'s')+' found for “'+term.trim()+'”.':'No matching collection found. Try a broader term.'):'Showing featured collections.';if(!found.length){const p=document.createElement('div');p.className='empty';p.textContent='Try a broader keyword such as Bible, history, saints, India or research.';results.append(p);}}
+form.addEventListener('submit',e=>{e.preventDefault();runSearch(input.value);});document.querySelectorAll('[data-query]').forEach(b=>b.addEventListener('click',()=>{input.value=b.dataset.query;runSearch(input.value);}));
+</script>
+</body></html>
